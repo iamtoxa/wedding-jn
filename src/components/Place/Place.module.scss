@@ -1,7 +1,9 @@
+$coef: min(100vw, 450px) / 390px;
 $gap_bg: 120px;
 
 .place {
     position: relative;
+    overflow: hidden;
 
     &__wrapper {
         position: relative;
@@ -22,6 +24,7 @@ $gap_bg: 120px;
         inset: 0;
         text-align: center;
         white-space: pre-wrap;
+        padding-bottom: 40px;
     }
 
     &__title {
@@ -56,7 +59,7 @@ $gap_bg: 120px;
         span {
             position: relative;
 
-            font-weight: 700;
+            font-weight: 500;
             font-style: Bold;
             font-size: 20px;
             line-height: 100%;

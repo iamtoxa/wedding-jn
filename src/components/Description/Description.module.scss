@@ -1,4 +1,4 @@
-$coef: 100vw / 390px;
+$coef: min(100vw, 450px) / 390px;
 
 .description {
     position: relative;

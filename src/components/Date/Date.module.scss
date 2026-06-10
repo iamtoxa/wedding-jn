@@ -1,3 +1,5 @@
+$coef: min(100vw, 450px) / 390px;
+
 .date {
     &__month {
         @include glina-script;
@@ -42,14 +44,19 @@
 
         &_active {
             color: #FEFAF1;
-            margin: 0 8px;
+            margin: 0 16px;
+
+            span {
+                display: block;
+                translate: 0 0px;
+            }
 
             &::before {
                 content: "";
                 position: absolute;
                 top: 50%;
                 left: 50%;
-                translate: -50% -50%;
+                translate: -50% -55%;
                 width: 60px;
                 height: 57px;
                 background: url('/images/date/active.svg');
