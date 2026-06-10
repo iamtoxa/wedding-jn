@@ -4,12 +4,16 @@ $gap_bg: 64px;
     isolation: isolate;
     position: relative;
     
+    width: 100%;
+    overflow: hidden;
+
+    
     &__start {
         position: relative;
         width: calc(100% + $gap_bg);
         margin: 0 -#{$gap_bg / 2};
         margin-top: -110px;
-        z-index: -1;
+        z-index: 3;
     }
 
     &__image { 

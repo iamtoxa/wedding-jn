@@ -3,6 +3,7 @@ $gap_bg: 120px;
 .living {
     position: relative;
     z-index: 1;
+    overflow: hidden;
 
     &__wrapper {
         position: relative;
