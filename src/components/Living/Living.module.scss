@@ -1,0 +1,55 @@
+$gap_bg: 120px;
+
+.living {
+    position: relative;
+    z-index: 1;
+
+    &__wrapper {
+        position: relative;
+    }
+    
+    &__bg {
+        width: calc(100% + $gap_bg);
+        max-height: 350px;
+        object-fit: contain;
+        margin: 0 -#{$gap_bg / 2};
+    }
+
+    &__content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        inset: 0;
+        text-align: center;
+        white-space: pre-wrap;
+    }
+
+    &__title {
+        @include glina-script;
+
+        margin-bottom: 16px;
+
+        font-weight: 400;
+        font-size: 40px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+
+        color: #FEFAF1;
+    }
+
+    &__text {
+        max-width: 284px;
+
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0%;
+        text-align: center;
+
+        color: #FEFAF1;
+    }
+}

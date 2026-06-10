@@ -1,0 +1,8 @@
+.icon {
+    display: block;
+    user-select: none;
+    pointer-events: none;
+
+    width: var(--icon-size, auto);
+    height: var(--icon-size, auto);
+}

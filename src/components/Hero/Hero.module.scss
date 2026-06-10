@@ -1,0 +1,87 @@
+.hero {
+    position: relative;
+    padding-top: 29px;
+    padding-inline: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &__name {
+        @include glina-script;
+
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 64px;
+        leading-trim: NONE;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+
+
+        color: #949A70;
+    }
+
+    &__symbol {
+        @include glina-script;
+
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 64px;
+        leading-trim: NONE;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+
+        color: #6D685B;
+    }
+
+    &__heart {
+        width: 50px;
+        display: inline-block;
+    }
+
+    &__row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        &:nth-child(2) {
+            justify-content: flex-end;
+        }
+    }
+
+    &__image {
+        width: 100vw;
+        max-width: 400px;
+    }
+
+    &__names {
+        width: 100%;
+        position: relative;
+        z-index: 1;
+        margin: 0 auto;
+        max-width: 340px;
+    }
+
+    &__addImage {
+        position: absolute;
+        top: 11px;
+        left: 50%;
+        translate: -50% 0;
+    }
+}
+
+@media (width >= 555px) {
+    .hero {
+        &__names {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        &__row {
+            display: contents;
+        }
+    }
+}

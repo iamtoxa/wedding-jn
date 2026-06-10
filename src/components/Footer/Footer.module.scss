@@ -1,0 +1,83 @@
+$gap_bg: 64px;
+
+.footer {
+    isolation: isolate;
+    position: relative;
+    
+    &__start {
+        position: relative;
+        width: calc(100% + $gap_bg);
+        margin: 0 -#{$gap_bg / 2};
+        margin-top: -110px;
+        z-index: -1;
+    }
+
+    &__image { 
+        position: relative;
+        margin-top: -30px;
+        width: 100%;
+        z-index: -2;
+    }
+
+    &__endWrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__end {
+        position: relative;
+        width: calc(100% + $gap_bg);
+        margin: 0 -#{$gap_bg / 2};
+        margin-top: -30px;
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 0 32px;
+
+        isolation: isolate;
+        z-index: 1;
+
+        position: absolute;
+        width: calc(100% - 64px);
+
+        @include glina-script;
+
+        font-weight: 400;
+        font-size: min(32px, 9vw);
+        line-height: 120%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+
+        color: #6D685B;
+
+        span {
+            z-index: 2;
+        }
+    }
+
+    &__date {
+        display: flex;
+        width: fit-content;
+        height: fit-content;
+        position: relative;
+        margin-bottom: 30px;
+        text-align: center;
+        align-self: flex-end;
+
+        span {
+            position: relative;
+        }
+    }
+
+    &__dateBg {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        translate: -50% -50%;
+    }
+}
