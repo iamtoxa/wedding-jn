@@ -28,7 +28,7 @@ const Place: React.FC<IProps> = ({
                         </div>
 
                         <div className={styles.place__text}>
-                            {'Банкетный зал "На Берегу" \nг. Липецк площадь Мира 25'}
+                            {'Банкетный зал "На Берегу" \nг. Липецк площадь Мира 2Б'}
                         </div>
                     </div>
                 </div>
