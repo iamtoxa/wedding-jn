@@ -43,7 +43,7 @@ const Place: React.FC<IProps> = ({
                     />
 
                     <span>
-                        Ждем вас в <span>15:00</span>
+                        Ждем вас в <span>14:30</span>
                     </span>
                 </div>
             </FadeInItem>
